@@ -164,3 +164,4 @@ MIT License - 随意使用和修改！
   ```powershell
   irm "https://raw.githubusercontent.com/luckyk255/coding/main/linux-cmd.ps1" | iex
   ```
+-   
