@@ -9,21 +9,32 @@
 ### 1️⃣ Linux Commands for PowerShell (`linux-cmd.ps1`)
 在 Windows PowerShell 中使用熟悉的 Linux 命令。
 
-#### 🚀 一键安装
+#### 🚀 一键安装（推荐）
 
-打开 PowerShell 运行：
-
+**方法一：直接安装**
 ```powershell
-irm https://raw.githubusercontent.com/luckyk255/coding/main/linux-cmd.ps1 | iex
+irm https://raw.githubusercontent.com/luckyk255/coding/main/install.ps1 | iex
 ```
 
-然后重启 PowerShell 或运行 `. $PROFILE` 加载命令。
+**方法二：下载后安装**
+```powershell
+# 下载安装脚本
+Invoke-WebRequest -Uri "https://raw.githubusercontent.com/luckyk255/coding/main/install.ps1" -OutFile "install.ps1"
+
+# 运行安装
+.\install.ps1
+```
+
+安装完成后，重启 PowerShell 或运行 `. $PROFILE` 即可使用。
 
 #### ⚙️ 手动安装
 
 1. 下载 `linux-cmd.ps1`
 2. 在 PowerShell 中运行：`notepad $PROFILE`
-3. 将 `linux-cmd.ps1` 的内容复制到文件中
+3. 添加以下内容到文件中：
+   ```powershell
+   . "D:\path\to\linux-cmd.ps1"
+   ```
 4. 保存并重启 PowerShell
 
 ---
@@ -162,6 +173,5 @@ MIT License - 随意使用和修改！
 
 - 一键安装 Linux Commands：
   ```powershell
-  irm "https://raw.githubusercontent.com/luckyk255/coding/main/linux-cmd.ps1" | iex
+  irm https://raw.githubusercontent.com/luckyk255/coding/main/install.ps1 | iex
   ```
--   
