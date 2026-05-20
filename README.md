@@ -78,24 +78,24 @@ Invoke-WebRequest -Uri "https://raw.githubusercontent.com/luckyk255/coding/main/
 - `du <path> [-h]` - Directory size
 - `top` - Process monitor (Ctrl+C to exit)
 - `kill <pid>` - Terminate process
-- `whoami` - Current user
-- `env` - Environment variables
+- `env [NAME]` / `get [NAME]` - List or read environment variables
+- `set NAME=value` / `export NAME=value` - Set environment variable (current session)
 
-#### Network
+#### Network & Ports
 - `wget <url> [-O filename]` - Download file
+- `port <port>` - Show process using a port (e.g. `port 8080`)
+- `lsof -i :<port>` - Same as `port` (Linux style, e.g. `lsof -i :8080`)
+- `killport <port>` / `kp <port>` - Kill process on port (e.g. `kp 3000`)
+- `fuser -k <port>/tcp` - Kill by port (Linux style, e.g. `fuser -k 8080/tcp`)
 
-#### Git Shortcuts
-- `gst` - git status
-- `gaa` - git add --all
-- `gcmsg "message"` - git commit -m
-- `gp` - git push
-- `gl` - git pull
-- `glog` - git log (pretty)
+#### Help
+- `help` - List all commands
+- `help <command>` - Show usage for one command
+- `<command> --help` - Same as above (e.g. `port --help`)
 
 #### Other
 - `which <command>` - Find command location
 - `clear` - Clear screen
-- `export VAR=value` - Set environment variable
 
 ---
 
